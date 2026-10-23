@@ -20,6 +20,7 @@ title: "Activities"
 
 | Month      | Speaker           | Topic                                                                                     |
 |------------|-------------------|-------------------------------------------------------------------------------------------|
+ October       | Chris Hails   | One Year, Two Hemispheres: Comparing Information Security in Europe and New Zealand |
  September       | Gabriel Akindeju   | Digital Safety and Security: Do we need a paradigm shift? |
  August       | Austin Chamberlain   | OWASP and AI - The LLM and Agentic AI Top 10 |
  July       | Andy Prow   | Digital-Safety: Maturing the cyber-security conversation from "Is this system secure?" to "Is this product safe?” |
